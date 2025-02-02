@@ -2,7 +2,7 @@
 - **Lugar**: Laboratorio L15 EII
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
- - [Germán]
+ - [Germán García de la Llana] (UO283016)
  - [Jorge Puente García] (UO294228)
  - [Iván García García] (UO293577)
 ___
@@ -16,6 +16,6 @@ ___
 
 ## Acuerdos
 ### Todos los miembros:
-- *Añadir los miembros del proyecto al README* [link issue]
+- *Añadir los miembros del proyecto al README* 
 - *Iniciar una revisión del código inicial* (https://github.com/Arquisoft/wichat_es6c/issues/2)
 - *Realizar un primer estudio del enunciado del proyecto* (https://github.com/Arquisoft/wichat_es6c/issues/3)
