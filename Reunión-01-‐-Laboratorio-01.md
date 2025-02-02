@@ -4,7 +4,7 @@
  - [Claudia Rodríguez Fuertes] (UO288406)
  - [Germán]
  - [Jorge Puente García] (UO294228)
- - [Iván]
+ - [Iván García García] (UO293577)
 ___
 
 ## Decisiones tomadas
