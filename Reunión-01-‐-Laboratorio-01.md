@@ -3,7 +3,7 @@
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
  - [Germán]
- - [Jorge Puente García](UO294228)
+ - [Jorge Puente García] (UO294228)
  - [Iván]
 ___
 
