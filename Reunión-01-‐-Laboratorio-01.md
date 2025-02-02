@@ -17,5 +17,5 @@ ___
 ## Acuerdos
 ### Todos los miembros:
 - *Añadir los miembros del proyecto al README* [link issue]
-- *Iniciar una revisión del código inicial*
-- *Realizar un primer estudio del enunciado del proyecto*
+- *Iniciar una revisión del código inicial* (https://github.com/Arquisoft/wichat_es6c/issues/2)
+- *Realizar un primer estudio del enunciado del proyecto* (https://github.com/Arquisoft/wichat_es6c/issues/3)
