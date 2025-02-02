@@ -3,7 +3,7 @@
 ## Participantes
  - [Claudia Rodríguez Fuertes] (UO288406)
  - [Germán]
- - [Jorge]
+ - [Jorge Puente García](UO294228)
  - [Iván]
 ___
 
@@ -17,4 +17,5 @@ ___
 ## Acuerdos
 ### Todos los miembros:
 - *Añadir los miembros del proyecto al README* [link issue]
-
+- *Iniciar una revisión del código inicial*
+- *Realizar un primer estudio del enunciado del proyecto*
