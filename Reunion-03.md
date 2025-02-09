@@ -18,6 +18,5 @@ ___
 ___
 
 ## Acuerdos
-### Todos los miembros | Alguien concreto:
 - Todos los miembros continuarán el desarrollo de la documentación siguiendo el reparto ya acordado.
 - [*Todos los miembros se informarán mejor de las tecnologías de bases de datos para poder tomar mejores decisiones.*](https://github.com/Arquisoft/wichat_es6c/issues/17#issue-2840841065)
