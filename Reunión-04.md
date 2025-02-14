@@ -22,4 +22,4 @@ ___
 ## Acuerdos
 - *Poner las secrets en GitHub.*
 - *Despliegue de la documentación en GitHub pages.*
-- *Documentarse sobre el uso del LLM y primeras pruebas [link]*
+- *Documentarse sobre el uso del LLM y primeras pruebas (https://github.com/Arquisoft/wichat_es6c/issues/21)*
