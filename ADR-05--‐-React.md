@@ -2,7 +2,7 @@
 
 (¿Qué nos obliga a tomar esta decisión?)
 
-## Decision
+## Decisión
 
 (Decisión tomada y su correspondiente justificación)
 
