@@ -8,4 +8,5 @@
 - [Plantilla](https://github.com/Arquisoft/wichat_es6c/wiki/Plantilla-reuniones)
 # ADR's
 - [ADR 01 ‐ Trunk Based Development](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-01-%E2%80%90-Trunk-Based-Development)
+- [ADR 02 ‐ JavaScript](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-02-%E2%80%90-JavaScript)
 - [Plantilla](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
