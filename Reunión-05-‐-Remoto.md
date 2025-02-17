@@ -9,11 +9,11 @@
 ___
 
 ## Agenda
-- Se hizo un primer despliegue de la documentación.
+- Hacer un primer despliegue de la documentación.
 
 ## Decisiones tomadas
 - Uso de mermaidCode para la documentación del proyecto.
-- Se tomó la decisión que en los apartados 5 y 7 hacer el apartado general de la documentación hasta tener los primeros prototipos de la aplicación.
+- Se tomó la decisión de que los apartados 5 y 7 quedarán incompletos hasta tener más avanzada la implementación.
 
 ___
 
