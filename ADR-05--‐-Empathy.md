@@ -1,17 +1,15 @@
 ## Contexto
 
-(¿Qué nos obliga a tomar esta decisión?)
+Necesitamos una API de un LLM para poder crear el chatbot del juego encargado de las pistas.
 
 ## Decisión
 
-(Decisión tomada y su correspondiente justificación)
+Se eligió utilizar la API de la empresa Empathy debido a que las claves nos son proporcionadas por el profesor.
 
 ## Consecuencias
 
 - **Beneficios**:
-  - **Beneficio1**: Explicación.
-  - **Beneficio2** ...
+  - API key proporcionada por el profesor. No hace falta dedicar tiempo a obtenerla.
 
 - **Deventajas**:
-  - **Deventaja1**: Explicación.
-  - **Deventaja2**: ...
+  - Tenemos poco conocimiento sobre él.
