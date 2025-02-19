@@ -8,11 +8,12 @@ Se ha decidido usar MongoDB como sistema de gestión de bases de datos debido a 
 ## Consecuencias
 
 - **Beneficios**:
-- **Flexible**: Permite evolucionar el esquema de base de datos con facilidad. No se necesita de un esquema previo.
--**Almacenamiento eficiente de datos JSON**: La integración con Node.js es mas directa y eficiente debido a que MongoDB almacena los datos en formato BSON
--**Distribuida y escalable**: Mejora el rendimiento a medida que aumenta el volumen de datos y usuarios. 
+  - **Flexible**: Permite evolucionar el esquema de base de datos con facilidad. No se necesita de un esquema previo.
+  - **Almacenamiento eficiente de datos JSON**: La integración con Node.js es mas directa y eficiente debido a que MongoDB almacena los datos en formato 
+     BSON.
+  - **Distribuida y escalable**: Mejora el rendimiento a medida que aumenta el volumen de datos y usuarios. 
 
 
 - **Desventajas**:
   - **Consultas complejas**: Algunas consultas que puedan involucrar relaciones o agregaciones complejas, pueden ser más lentas en MongoDB en comparación con una base de datos relacional. No soporta relaciones entre entidades para consultas.
-  - **Es una tecnología joven**
+  - **Es una tecnología joven**.
