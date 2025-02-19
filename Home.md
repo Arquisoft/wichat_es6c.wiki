@@ -14,4 +14,5 @@
 - [ADR 05 ‐ Empathy](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-05--‐-Empathy)
 - [ADR 06 ‐ MongoDB](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-06--‐-MongoDB)
 - [ADR 07 ‐ Docker](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-07--‐-Docker)
+- [ADR 08 ‐ Mistrailai](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-08--‐-Mistrailai)
 - [Plantilla](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-00-%E2%80%90-Plantilla-de-registro-de-decisiones-arquitectonicas)
