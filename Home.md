@@ -8,6 +8,7 @@
 - [Reunión 06 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reuni%C3%B3n-06-%E2%80%90-Laboratorio-04)
 - [Reunión 07 - Remoto](https://github.com/Arquisoft/wichat_es6c/wiki/Reuni%C3%B3n-07-%E2%80%90-Remoto)
 - [Reunión 08 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reuni%C3%B3n-08-%E2%80%90-Laboratorio-05)
+- [Reunión 07 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reunión-09-‐-Laboratorio-06)
 - [Plantilla](https://github.com/Arquisoft/wichat_es6c/wiki/Plantilla-reuniones)
 # ADR's
 - [ADR 01 ‐ Trunk Based Development](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-01-%E2%80%90-Trunk-Based-Development)
