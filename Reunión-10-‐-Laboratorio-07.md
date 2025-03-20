@@ -9,7 +9,7 @@
 ___
 
 ## Agenda
-- *Segundo entregable*
+- *Revisión del segundo entregable*
 
 ## Decisiones tomadas
 - *Seguir con el desarrollo y completar los requisitos de la aplicación*
