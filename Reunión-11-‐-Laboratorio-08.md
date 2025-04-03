@@ -9,7 +9,7 @@
 ___
 
 ## Agenda
-- *Tema 1*
+- *Repaso del trabajo realizado durante la semana*
 
 
 ## Decisiones tomadas
