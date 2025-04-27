@@ -13,6 +13,8 @@
 - [Reunión 11 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reunión-11-‐-Laboratorio)
 - [Reunión 12 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reunión-12-‐-Laboratorio-09)
 - [Reunión 13 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reunión--13-‐-Laboratorio-10)
+- [Reunión 14 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reuni%C3%B3n-14-%E2%80%90-Laboratorio-11)
+- [Reunión 15 - Laboratorio](https://github.com/Arquisoft/wichat_es6c/wiki/Reuni%C3%B3n-15-%E2%80%90-Laboratorio-12)
 - [Plantilla](https://github.com/Arquisoft/wichat_es6c/wiki/Plantilla-reuniones)
 # ADR's
 - [ADR 01 ‐ Trunk Based Development](https://github.com/Arquisoft/wichat_es6c/wiki/ADR-01-%E2%80%90-Trunk-Based-Development)
