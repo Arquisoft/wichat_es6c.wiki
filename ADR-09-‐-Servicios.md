@@ -9,7 +9,7 @@ Hemos empleado este tipo de arquitectura porque el código dada al principio est
 ## Consecuencias
 
 - **Beneficios**:
-  - *Modularidad**: Los servicios son independientes unos de otros, por lo que se puede alterar su funcionamiento si afectar a los otros.
+  - **Modularidad**: Los servicios son independientes unos de otros, por lo que se puede alterar su funcionamiento si afectar a los otros.
   - **Disponiblidad**: Aunque haya un fallo en alguno de los servicios se sigue pudiendo utilizar la aplicación web, pues son independientes entre si.
   
 
